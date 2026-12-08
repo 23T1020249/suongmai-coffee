@@ -1,0 +1,17 @@
+/* Phần bổ sung cho Tailwind */
+.hero-title { letter-spacing: -0.03em; text-wrap: balance; }
+.field {
+  width: 100%; border-radius: 0.75rem; border: 1px solid rgb(15 47 58 / .25);
+  background: #fff; padding: 0.7rem 1rem; font: inherit;
+}
+.field:focus-visible, a:focus-visible, button:focus-visible {
+  outline: 3px solid #F4B93E; outline-offset: 2px;
+}
+.field:user-invalid { border-color: #B3261E; }
+.step-num {
+  display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem;
+  border-radius: 9999px; background: #0F2F3A; color: #F4B93E; font-weight: 900;
+}
+.menu-row { transition: background-color .2s; }
+.menu-row:hover { background-color: #E8F0EE; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sương Mai Coffee – Cà phê rang tại Đà Nẵng</title>
+<meta name="description" content="Cà phê rang xay thủ công tại Đà Nẵng. Rang sáng, giao trong ngày.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { sea: '#0F2F3A', mist: '#E8F0EE', roast: '#4A2A17', sun: '#F4B93E', foam: '#FAFCFB' },
+  fontFamily: { sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'] }
+}}}
+</script>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body class="bg-foam text-sea font-sans antialiased">
+
+<header class="bg-sea text-foam">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5" aria-label="Điều hướng chính">
+    <a href="#" class="text-lg font-black tracking-tight">Sương Mai</a>
+    <ul class="hidden gap-8 text-sm font-medium sm:flex">
+      <li><a class="hover:text-sun" href="#menu">Thực đơn</a></li>
+      <li><a class="hover:text-sun" href="#quy-trinh">Quy trình</a></li>
+      <li><a class="hover:text-sun" href="#dat-hang">Đặt hàng</a></li>
+    </ul>
+    <a href="#dat-hang" class="rounded-full bg-sun px-4 py-2 text-sm font-bold text-sea hover:bg-foam">Đặt cà phê</a>
+  </nav>
+
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 pb-20 pt-12 md:grid-cols-12 md:pb-28 md:pt-20">
+    <div class="md:col-span-8">
+      <h1 class="hero-title text-5xl font-black leading-[1.05] sm:text-7xl">
+        Rang lúc sáu giờ.<br>Đến tay bạn trước trưa.
+      </h1>
+      <p class="mt-6 max-w-lg text-lg text-mist/80">
+        Chúng tôi rang từng mẻ nhỏ ngay tại Đà Nẵng và giao trong ngày, để hạt cà phê còn thơm khi bạn xay.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#dat-hang" class="rounded-full bg-sun px-6 py-3 font-bold text-sea hover:bg-foam">Đặt túi đầu tiên</a>
+        <a href="#menu" class="rounded-full border border-mist/40 px-6 py-3 font-medium hover:border-sun hover:text-sun">Xem thực đơn</a>
+      </div>
+    </div>
+    <aside class="self-end md:col-span-4" aria-label="Mẻ rang hôm nay">
+      <div class="rounded-3xl bg-roast p-6">
+        <p class="text-sm text-mist/70">Mẻ rang hôm nay</p>
+        <p class="mt-1 text-2xl font-bold">Cầu Đất – Lâm Đồng</p>
+        <p class="mt-3 text-sm text-mist/70">Rang vừa · Hậu vị cacao, cam vàng</p>
+        <p class="mt-5 text-sm font-medium text-sun">Còn 38 túi</p>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<main>
+  <section id="menu" class="mx-auto max-w-6xl px-5 py-20">
+    <h2 class="text-3xl font-black sm:text-4xl">Thực đơn hạt rang</h2>
+    <p class="mt-3 max-w-xl text-sea/70">Ba loại hạt, ba cách pha. Giá cho túi 250 g.</p>
+    <ul class="mt-10 divide-y divide-sea/15 border-y border-sea/15">
+      <li class="menu-row grid gap-2 py-6 sm:grid-cols-12 sm:items-center">
+        <h3 class="text-xl font-bold sm:col-span-4">Robusta Buôn Ma Thuột</h3>
+        <p class="text-sea/70 sm:col-span-5">Đậm, sánh, ít chua. Hợp pha phin và cà phê sữa đá.</p>
+        <p class="font-bold sm:col-span-3 sm:text-right">95.000đ</p>
+      </li>
+      <li class="menu-row grid gap-2 py-6 sm:grid-cols-12 sm:items-center">
+        <h3 class="text-xl font-bold sm:col-span-4">Arabica Cầu Đất</h3>
+        <p class="text-sea/70 sm:col-span-5">Chua thanh, hậu ngọt như cam. Hợp pha V60 và pour-over.</p>
+        <p class="font-bold sm:col-span-3 sm:text-right">145.000đ</p>
+      </li>
+      <li class="menu-row grid gap-2 py-6 sm:grid-cols-12 sm:items-center">
+        <h3 class="text-xl font-bold sm:col-span-4">Blend Sương Mai</h3>
+        <p class="text-sea/70 sm:col-span-5">70% Arabica, 30% Robusta. Cân bằng, dễ uống mỗi ngày.</p>
+        <p class="font-bold sm:col-span-3 sm:text-right">120.000đ</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="quy-trinh" class="bg-mist py-20">
+    <div class="mx-auto max-w-6xl px-5">
+      <h2 class="text-3xl font-black sm:text-4xl">Từ lò rang đến cửa nhà bạn</h2>
+      <ol class="mt-10 grid gap-8 md:grid-cols-3">
+        <li><span class="step-num">1</span><h3 class="mt-4 text-xl font-bold">Rang</h3><p class="mt-2 text-sea/70">Mẻ nhỏ 5 kg, rang từ 6 giờ sáng và nghỉ hạt 4 giờ.</p></li>
+        <li><span class="step-num">2</span><h3 class="mt-4 text-xl font-bold">Đóng gói</h3><p class="mt-2 text-sea/70">Túi có van một chiều, ghi rõ ngày rang trên từng túi.</p></li>
+        <li><span class="step-num">3</span><h3 class="mt-4 text-xl font-bold">Giao</h3><p class="mt-2 text-sea/70">Đặt trước 11 giờ, nhận trong ngày tại nội thành Đà Nẵng.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="dat-hang" class="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-2">
+    <div>
+      <h2 class="text-3xl font-black sm:text-4xl">Đặt cà phê</h2>
+      <p class="mt-3 max-w-md text-sea/70">Điền thông tin, chúng tôi gọi xác nhận trong 15 phút. Miễn phí giao từ 2 túi.</p>
+    </div>
+    <form id="order-form" class="space-y-5" novalidate>
+      <div>
+        <label for="name" class="mb-1 block text-sm font-medium">Họ và tên</label>
+        <input id="name" name="name" required class="field" autocomplete="name">
+      </div>
+      <div>
+        <label for="phone" class="mb-1 block text-sm font-medium">Số điện thoại</label>
+        <input id="phone" name="phone" type="tel" required pattern="0[0-9]{9}" class="field" autocomplete="tel" placeholder="0905 123 456">
+      </div>
+      <div>
+        <label for="bean" class="mb-1 block text-sm font-medium">Loại hạt</label>
+        <select id="bean" name="bean" class="field">
+          <option>Robusta Buôn Ma Thuột</option>
+          <option>Arabica Cầu Đất</option>
+          <option>Blend Sương Mai</option>
+        </select>
+      </div>
+      <button type="submit" class="w-full rounded-full bg-sea px-6 py-3 font-bold text-foam hover:bg-roast">Gửi đơn hàng</button>
+      <p id="form-msg" class="min-h-6 text-sm font-medium" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="bg-sea text-mist/80">
+  <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm sm:flex-row sm:justify-between">
+    <p>Sương Mai Coffee, 12 Bạch Đằng, Hải Châu, Đà Nẵng</p>
+    <p>Mở cửa 6:00–18:00 mỗi ngày</p>
+  </div>
+</footer>
+
+<script src="src/main.js"></script>
+</body>
+</html>
